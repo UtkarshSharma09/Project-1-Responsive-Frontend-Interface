@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anchor — Grounded Financial Guidance</title>
+<meta name="description" content="Anchor helps you build wealth with a steady, honest plan instead of noise.">
+
+<!-- Preconnect + fonts: Inter for headings, Roboto for body (3 weights total) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="Anchor home">
+      <svg class="logo-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <circle cx="14" cy="7" r="3" stroke="currentColor" stroke-width="2"/>
+        <path d="M14 10V20M7 15c0 3.5 3 6.5 7 6.5s7-3 7-6.5M7 15H4M21 15h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>Anchor</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#features">How it works</a></li>
+        <li><a href="#insight">Insight</a></li>
+        <li><a href="#footer-plans">Plans</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#footer-plans" class="btn btn-ghost">Log in</a>
+        <a href="#footer-plans" class="btn btn-primary">Get started</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">A financial plan that holds still</p>
+        <h1 id="hero-heading">Build wealth on a foundation that doesn't shift with the market.</h1>
+        <p class="hero-sub">Anchor turns your income, debts, and goals into one steady plan — reviewed by a real advisor, not a headline.</p>
+        <div class="hero-actions">
+          <a href="#footer-plans" class="btn btn-primary btn-lg">Start your plan</a>
+          <a href="#features" class="btn btn-outline btn-lg">See how it works</a>
+        </div>
+        <p class="hero-trust">No market jargon. No hidden fees. Cancel anytime.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 320 320" class="anchor-line-graphic">
+          <line x1="30" y1="270" x2="290" y2="270" stroke="#A5956F" stroke-width="2" />
+          <circle cx="60" cy="230" r="6" fill="#A0D4E0" />
+          <circle cx="130" cy="180" r="6" fill="#A0D4E0" />
+          <circle cx="200" cy="140" r="6" fill="#A5956F" />
+          <circle cx="270" cy="90" r="7" fill="#A5956F" />
+          <polyline points="60,230 130,180 200,140 270,90" fill="none" stroke="#3A3226" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 6"/>
+          <line x1="270" y1="90" x2="270" y2="270" stroke="#A5956F" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT GRID + SIDEBAR -->
+  <section class="content-section" id="features" aria-labelledby="features-heading">
+    <div class="content-layout">
+
+      <div class="content-main">
+        <h2 id="features-heading">Three habits. One steady plan.</h2>
+        <p class="section-lead">Anchor isn't a trading app. It's a quiet system that keeps your money pointed in one direction.</p>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="6" y="14" width="5" height="12" rx="1" fill="#A0D4E0"/><rect x="13.5" y="8" width="5" height="18" rx="1" fill="#A5956F"/><rect x="21" y="17" width="5" height="9" rx="1" fill="#A0D4E0"/></svg>
+            </span>
+            <h3>See the whole picture</h3>
+            <p>Every account, debt, and subscription in one place — updated automatically, explained in plain words.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="10" stroke="#A5956F" stroke-width="2"/><path d="M16 10v6l4 3" stroke="#A0D4E0" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Set a pace, not a guess</h3>
+            <p>We turn your goals into a monthly rhythm you can actually keep, instead of a number that changes with the news.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 5l3.5 7.2 7.9 1.1-5.7 5.6 1.3 7.9L16 23.2 8.9 26.8l1.4-7.9-5.7-5.6 7.9-1.1L16 5z" stroke="#A5956F" stroke-width="2" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Talk to someone, not a bot</h3>
+            <p>A licensed advisor checks your plan every quarter and adjusts it with you, not for you.</p>
+          </article>
+
+        </div>
+      </div>
+
+      <aside class="sidebar-panel" id="insight" aria-labelledby="insight-heading">
+        <h2 id="insight-heading">Your stability check</h2>
+        <p class="sidebar-lead">Move the slider to see how a small, steady monthly amount adds up over time.</p>
+
+        <label for="monthlyRange" class="range-label">
+          Monthly amount: <span id="monthlyValue">150</span>/mo
+        </label>
+        <input type="range" id="monthlyRange" min="25" max="500" step="25" value="150" aria-describedby="projectionResult">
+
+        <p class="projection" id="projectionResult">
+          In 10 years, at a steady 5% average return, that's roughly
+          <strong id="projectionTotal">$23,300</strong>.
+        </p>
+
+        <div class="sidebar-divider" role="presentation"></div>
+
+        <h3 class="sidebar-subhead">Frequently asked</h3>
+        <div class="faq" id="faqList">
+          <details>
+            <summary>Is my money invested automatically?</summary>
+            <p>Only after you approve the plan with your advisor. Nothing moves without your say.</p>
+          </details>
+          <details>
+            <summary>What does it cost?</summary>
+            <p>One flat monthly fee, shown before you sign up — no percentage-of-assets pricing.</p>
+          </details>
+          <details>
+            <summary>Can I pause contributions?</summary>
+            <p>Yes, anytime, directly from your dashboard. Your plan adjusts automatically.</p>
+          </details>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer-plans">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#top" class="logo logo-footer" aria-label="Anchor home">
+        <svg class="logo-mark" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <circle cx="14" cy="7" r="3" stroke="currentColor" stroke-width="2"/>
+          <path d="M14 10V20M7 15c0 3.5 3 6.5 7 6.5s7-3 7-6.5M7 15H4M21 15h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Anchor</span>
+      </a>
+      <p>A steadier way to plan your money.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">How it works</a></li>
+          <li><a href="#insight">Insight tool</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Disclosures</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Anchor Financial Wellness. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
